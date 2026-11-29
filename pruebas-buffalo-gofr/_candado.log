@@ -1,0 +1,17 @@
+candado tomado corrida 1 12:25:55; producir vivos: 1
+midiendo corrida 1 12:26:53
+MEMORIA nethttp tras la carga: VmHWM:	   18596 kB VmRSS:	   18596 kB
+LOG nethttp (líneas que escribió el servidor): 0
+
+FIN
+```
+candado suelto corrida 1 12:31:06
+candado tomado corrida 2 13:01:58; producir vivos: 0
+midiendo corrida 2 13:02:10
+MEMORIA nethttp10 tras la carga: VmHWM:	   19024 kB VmRSS:	   19024 kB
+LOG nethttp10 (líneas que escribió el servidor): 0
+
+FIN
+```
+candado suelto corrida 2 13:07:08
+FIN

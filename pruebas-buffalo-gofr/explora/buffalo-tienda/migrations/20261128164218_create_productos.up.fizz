@@ -1,0 +1,6 @@
+create_table("productos") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("nombre", "string", {})
+	t.Column("precio", "integer", {})
+	t.Timestamps()
+}
