@@ -184,6 +184,7 @@ Si el vídeo es para **miembros del canal**, la carpeta lo dice en su README y e
 | [`pruebas-estructura-api-real`](pruebas-estructura-api-real/) | Golang project structure: por capas o por funcionalidad, la misma API medida | [z9MPfx8fWk0](https://youtu.be/z9MPfx8fWk0) |
 | [`pruebas-buffalo-gofr`](pruebas-buffalo-gofr/) | El Rails de Go: Buffalo contra GoFr (y Goravel). Lo instalé, lo usé y lo medí | [rnMiD8dDfJk](https://youtu.be/rnMiD8dDfJk) |
 | [`pruebas-errores-best-practices`](pruebas-errores-best-practices/) | Golang error handling: best practices (con código ejecutado) | [mv5FGj2KHPI](https://youtu.be/mv5FGj2KHPI) |
+| [`pruebas-mismo-compilador`](pruebas-mismo-compilador/) | Si C y C++ usan el mismo compilador, ¿por qué dan resultados distintos? (gcc, g++, clang y Go) | [inBM7zHdqyY](https://youtu.be/inBM7zHdqyY) |
 | [`pruebas-go-vs-php`](pruebas-go-vs-php/) | ¿Go o PHP? Lo medí con PHP 8.5 y FrankenPHP (y el modo worker no ganó) | [xaqTZ6v9Po8](https://youtu.be/xaqTZ6v9Po8) |
 | [`pruebas-go-vs-python`](pruebas-go-vs-python/) | ¿Go o Python? Lo medí: velocidad, memoria y FastAPI (de 3 a 134 veces) | [G7Ghf7UNhiQ](https://youtu.be/G7Ghf7UNhiQ) |
 | [`pruebas-go-vs-ruby`](pruebas-go-vs-ruby/) | ¿Go o Ruby? Lo medí con Ruby 4, YJIT y ZJIT (2026) | [5K0stB0oSQU](https://youtu.be/5K0stB0oSQU) |
