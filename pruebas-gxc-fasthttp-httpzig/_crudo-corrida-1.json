@@ -1,0 +1,222 @@
+{
+ "httpz|c16": {
+  "rps": 62918.02,
+  "p50": 0.096,
+  "p99": 48.13,
+  "total": 944983,
+  "cpu": 199.4,
+  "mem": 6.71,
+  "hilos": 34,
+  "errores": "connect 0, read 0, write 0, timeout 12",
+  "reposo": 2.36
+ },
+ "httpz|c64": {
+  "rps": 92772.83,
+  "p50": 0.318,
+  "p99": 59.72,
+  "total": 1400903,
+  "cpu": 199.2,
+  "mem": 7.0,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.36
+ },
+ "httpz|c256": {
+  "rps": 96610.85,
+  "p50": 1.37,
+  "p99": 61.65,
+  "total": 1457732,
+  "cpu": 200.7,
+  "mem": 10.5,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.36
+ },
+ "httpz|c1024": {
+  "rps": 84169.47,
+  "p50": 7.08,
+  "p99": 65.48,
+  "total": 1266826,
+  "cpu": 199.9,
+  "mem": 24.12,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.36
+ },
+ "httpz|c64-close": {
+  "rps": 50346.56,
+  "p50": 0.468,
+  "p99": 36.02,
+  "total": 756725,
+  "cpu": 200.3,
+  "mem": 20.23,
+  "hilos": 34,
+  "errores": "connect 0, read 756712, write 0, timeout 43",
+  "reposo": 2.36
+ },
+ "httpz-1w2h|c16": {
+  "rps": 171205.32,
+  "p50": 0.06,
+  "p99": 0.233,
+  "total": 2584995,
+  "cpu": 136.7,
+  "mem": 4.96,
+  "hilos": 4,
+  "errores": "connect 0, read 0, write 0, timeout 12",
+  "reposo": 1.61
+ },
+ "httpz-1w2h|c64": {
+  "rps": 438668.07,
+  "p50": 0.091,
+  "p99": 22.2,
+  "total": 6596254,
+  "cpu": 199.5,
+  "mem": 3.93,
+  "hilos": 4,
+  "errores": "",
+  "reposo": 1.61
+ },
+ "httpz-1w2h|c256": {
+  "rps": 420236.17,
+  "p50": 0.405,
+  "p99": 24.44,
+  "total": 6332554,
+  "cpu": 198.8,
+  "mem": 7.49,
+  "hilos": 4,
+  "errores": "connect 0, read 0, write 0, timeout 241",
+  "reposo": 1.61
+ },
+ "httpz-1w2h|c1024": {
+  "rps": 359593.88,
+  "p50": 1.96,
+  "p99": 24.28,
+  "total": 5428814,
+  "cpu": 199.6,
+  "mem": 21.05,
+  "hilos": 4,
+  "errores": "",
+  "reposo": 1.61
+ },
+ "httpz-1w2h|c64-close": {
+  "rps": 127211.77,
+  "p50": 0.20800000000000002,
+  "p99": 1.44,
+  "total": 1920667,
+  "cpu": 199.3,
+  "mem": 20.73,
+  "hilos": 4,
+  "errores": "connect 0, read 1920653, write 0, timeout 34",
+  "reposo": 1.61
+ },
+ "nethttp|c16": {
+  "rps": 200228.89,
+  "p50": 0.047,
+  "p99": 0.462,
+  "total": 3023250,
+  "cpu": 194.3,
+  "mem": 9.72,
+  "hilos": 6,
+  "errores": "connect 0, read 0, write 0, timeout 12",
+  "reposo": 1.65
+ },
+ "nethttp|c64": {
+  "rps": 221645.1,
+  "p50": 0.24,
+  "p99": 1.23,
+  "total": 3346827,
+  "cpu": 196.5,
+  "mem": 10.39,
+  "hilos": 6,
+  "errores": "",
+  "reposo": 1.65
+ },
+ "nethttp|c256": {
+  "rps": 200902.76,
+  "p50": 1.2,
+  "p99": 3.89,
+  "total": 3033257,
+  "cpu": 196.7,
+  "mem": 15.17,
+  "hilos": 6,
+  "errores": "connect 0, read 0, write 0, timeout 2",
+  "reposo": 1.65
+ },
+ "nethttp|c1024": {
+  "rps": 150910.67,
+  "p50": 6.62,
+  "p99": 10.91,
+  "total": 2278661,
+  "cpu": 198.8,
+  "mem": 45.01,
+  "hilos": 6,
+  "errores": "connect 0, read 0, write 0, timeout 1",
+  "reposo": 1.65
+ },
+ "nethttp|c64-close": {
+  "rps": 19904.33,
+  "p50": 0.664,
+  "p99": 10.69,
+  "total": 300126,
+  "cpu": 57.4,
+  "mem": 35.07,
+  "hilos": 6,
+  "errores": "",
+  "reposo": 1.65
+ },
+ "fasthttp|c16": {
+  "rps": 248228.63,
+  "p50": 0.038,
+  "p99": 0.311,
+  "total": 3748078,
+  "cpu": 182.0,
+  "mem": 10.01,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 7",
+  "reposo": 2.52
+ },
+ "fasthttp|c64": {
+  "rps": 375040.67,
+  "p50": 0.14,
+  "p99": 0.784,
+  "total": 5663182,
+  "cpu": 198.8,
+  "mem": 9.94,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 60",
+  "reposo": 2.52
+ },
+ "fasthttp|c256": {
+  "rps": 353428.44,
+  "p50": 0.6880000000000001,
+  "p99": 2.09,
+  "total": 5334324,
+  "cpu": 199.3,
+  "mem": 14.95,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.52
+ },
+ "fasthttp|c1024": {
+  "rps": 240470.14,
+  "p50": 3.94,
+  "p99": 7.64,
+  "total": 3622624,
+  "cpu": 199.6,
+  "mem": 43.2,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.52
+ },
+ "fasthttp|c64-close": {
+  "rps": 29929.21,
+  "p50": 0.405,
+  "p99": 11.44,
+  "total": 451802,
+  "cpu": 57.7,
+  "mem": 38.26,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.52
+ }
+}

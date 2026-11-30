@@ -185,6 +185,12 @@ Si el vídeo es para **miembros del canal**, la carpeta lo dice en su README y e
 | [`pruebas-buffalo-gofr`](pruebas-buffalo-gofr/) | El Rails de Go: Buffalo contra GoFr (y Goravel). Lo instalé, lo usé y lo medí | [rnMiD8dDfJk](https://youtu.be/rnMiD8dDfJk) |
 | [`pruebas-errores-best-practices`](pruebas-errores-best-practices/) | Golang error handling: best practices (con código ejecutado) | [mv5FGj2KHPI](https://youtu.be/mv5FGj2KHPI) |
 | [`pruebas-mismo-compilador`](pruebas-mismo-compilador/) | Si C y C++ usan el mismo compilador, ¿por qué dan resultados distintos? (gcc, g++, clang y Go) | [inBM7zHdqyY](https://youtu.be/inBM7zHdqyY) |
+| [`pruebas-go-vs-haskell`](pruebas-go-vs-haskell/) | ¿Go o Haskell? Lo medí: el lenguaje funcional puro contra Go (2026) | [zlJL98XtTQE](https://youtu.be/zlJL98XtTQE) |
+| [`pruebas-go-vs-d`](pruebas-go-vs-d/) | ¿Go o D? Lo medí: el C++ con recolector contra Go (2026) | [lC3gFNAI9aQ](https://youtu.be/lC3gFNAI9aQ) |
+| [`pruebas-go-vs-nim`](pruebas-go-vs-nim/) | ¿Go o Nim? Lo medí: el lenguaje con cara de Python que compila a C (2026) | [AdW6AN7f5ns](https://youtu.be/AdW6AN7f5ns) |
+| [`pruebas-go-vs-julia`](pruebas-go-vs-julia/) | ¿Go o Julia? Lo medí: el lenguaje de la ciencia de datos como servidor web (2026) | [sS-jhUCvXNI](https://youtu.be/sS-jhUCvXNI) |
+| [`pruebas-gxc-frameworks`](pruebas-gxc-frameworks/) | ¿Gin, Echo, Fiber o Chi? El mismo API en los cuatro, medido | [sZnsOfigMFo](https://youtu.be/sZnsOfigMFo) |
+| [`pruebas-gxc-fasthttp-httpzig`](pruebas-gxc-fasthttp-httpzig/) | fasthttp contra http.zig: el mismo endpoint, medido | [G0oS0IvKRdU](https://youtu.be/G0oS0IvKRdU) |
 | [`pruebas-go-vs-php`](pruebas-go-vs-php/) | ¿Go o PHP? Lo medí con PHP 8.5 y FrankenPHP (y el modo worker no ganó) | [xaqTZ6v9Po8](https://youtu.be/xaqTZ6v9Po8) |
 | [`pruebas-go-vs-python`](pruebas-go-vs-python/) | ¿Go o Python? Lo medí: velocidad, memoria y FastAPI (de 3 a 134 veces) | [G7Ghf7UNhiQ](https://youtu.be/G7Ghf7UNhiQ) |
 | [`pruebas-go-vs-ruby`](pruebas-go-vs-ruby/) | ¿Go o Ruby? Lo medí con Ruby 4, YJIT y ZJIT (2026) | [5K0stB0oSQU](https://youtu.be/5K0stB0oSQU) |

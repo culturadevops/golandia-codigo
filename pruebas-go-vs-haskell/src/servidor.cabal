@@ -1,0 +1,10 @@
+cabal-version:      3.0
+name:               servidor
+version:            0.1.0
+build-type:         Simple
+
+executable servidor
+    main-is:          Main.hs
+    build-depends:    base, bytestring, text, unordered-containers, wai, warp, http-types
+    default-language: GHC2021
+    ghc-options:      -O2 -threaded -rtsopts

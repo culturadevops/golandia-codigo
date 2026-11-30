@@ -1,0 +1,222 @@
+{
+ "httpz-1w2h|c16": {
+  "rps": 167154.55,
+  "p50": 0.061,
+  "p99": 0.265,
+  "total": 2524008,
+  "cpu": 139.4,
+  "mem": 4.0,
+  "hilos": 4,
+  "errores": "",
+  "reposo": 1.43
+ },
+ "httpz-1w2h|c64": {
+  "rps": 420578.43,
+  "p50": 0.093,
+  "p99": 22.0,
+  "total": 6324759,
+  "cpu": 198.7,
+  "mem": 4.0,
+  "hilos": 4,
+  "errores": "connect 0, read 0, write 0, timeout 57",
+  "reposo": 1.43
+ },
+ "httpz-1w2h|c256": {
+  "rps": 414592.33,
+  "p50": 0.40800000000000003,
+  "p99": 24.11,
+  "total": 6253598,
+  "cpu": 199.6,
+  "mem": 7.12,
+  "hilos": 4,
+  "errores": "connect 0, read 0, write 0, timeout 249",
+  "reposo": 1.43
+ },
+ "httpz-1w2h|c1024": {
+  "rps": 329881.08,
+  "p50": 2.26,
+  "p99": 25.09,
+  "total": 4979489,
+  "cpu": 199.2,
+  "mem": 21.2,
+  "hilos": 4,
+  "errores": "",
+  "reposo": 1.43
+ },
+ "httpz-1w2h|c64-close": {
+  "rps": 124815.78,
+  "p50": 0.20700000000000002,
+  "p99": 1.41,
+  "total": 1877307,
+  "cpu": 199.0,
+  "mem": 19.99,
+  "hilos": 4,
+  "errores": "connect 0, read 1877293, write 0, timeout 40",
+  "reposo": 1.43
+ },
+ "nethttp|c16": {
+  "rps": 198014.99,
+  "p50": 0.047,
+  "p99": 0.518,
+  "total": 2970253,
+  "cpu": 194.0,
+  "mem": 9.92,
+  "hilos": 6,
+  "errores": "connect 0, read 0, write 0, timeout 11",
+  "reposo": 2.37
+ },
+ "nethttp|c64": {
+  "rps": 212880.56,
+  "p50": 0.249,
+  "p99": 1.38,
+  "total": 3214452,
+  "cpu": 196.3,
+  "mem": 9.8,
+  "hilos": 6,
+  "errores": "",
+  "reposo": 2.37
+ },
+ "nethttp|c256": {
+  "rps": 197940.82,
+  "p50": 1.22,
+  "p99": 3.93,
+  "total": 2984354,
+  "cpu": 197.0,
+  "mem": 15.87,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 1",
+  "reposo": 2.37
+ },
+ "nethttp|c1024": {
+  "rps": 145745.8,
+  "p50": 6.87,
+  "p99": 10.94,
+  "total": 2200385,
+  "cpu": 199.3,
+  "mem": 45.32,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.37
+ },
+ "nethttp|c64-close": {
+  "rps": 19770.4,
+  "p50": 0.686,
+  "p99": 10.71,
+  "total": 298440,
+  "cpu": 59.0,
+  "mem": 34.83,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.37
+ },
+ "fasthttp|c16": {
+  "rps": 245284.15,
+  "p50": 0.038,
+  "p99": 0.425,
+  "total": 3679259,
+  "cpu": 181.7,
+  "mem": 10.74,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 12",
+  "reposo": 2.36
+ },
+ "fasthttp|c64": {
+  "rps": 376244.23,
+  "p50": 0.14,
+  "p99": 0.739,
+  "total": 5681269,
+  "cpu": 199.4,
+  "mem": 9.59,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.36
+ },
+ "fasthttp|c256": {
+  "rps": 358620.02,
+  "p50": 0.679,
+  "p99": 2.04,
+  "total": 5410015,
+  "cpu": 199.6,
+  "mem": 15.2,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 123",
+  "reposo": 2.36
+ },
+ "fasthttp|c1024": {
+  "rps": 248944.76,
+  "p50": 3.81,
+  "p99": 7.42,
+  "total": 3754541,
+  "cpu": 199.9,
+  "mem": 42.73,
+  "hilos": 7,
+  "errores": "",
+  "reposo": 2.36
+ },
+ "fasthttp|c64-close": {
+  "rps": 28153.59,
+  "p50": 0.41300000000000003,
+  "p99": 11.02,
+  "total": 425090,
+  "cpu": 55.1,
+  "mem": 38.32,
+  "hilos": 7,
+  "errores": "connect 0, read 0, write 0, timeout 2",
+  "reposo": 2.36
+ },
+ "httpz|c16": {
+  "rps": 63282.98,
+  "p50": 0.094,
+  "p99": 49.38,
+  "total": 949230,
+  "cpu": 199.4,
+  "mem": 6.54,
+  "hilos": 34,
+  "errores": "connect 0, read 0, write 0, timeout 10",
+  "reposo": 2.47
+ },
+ "httpz|c64": {
+  "rps": 93509.38,
+  "p50": 0.301,
+  "p99": 60.49,
+  "total": 1405903,
+  "cpu": 200.8,
+  "mem": 7.16,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.47
+ },
+ "httpz|c256": {
+  "rps": 97760.44,
+  "p50": 1.27,
+  "p99": 61.96,
+  "total": 1473768,
+  "cpu": 200.6,
+  "mem": 10.45,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.47
+ },
+ "httpz|c1024": {
+  "rps": 83990.51,
+  "p50": 7.37,
+  "p99": 63.83,
+  "total": 1262191,
+  "cpu": 199.8,
+  "mem": 24.94,
+  "hilos": 34,
+  "errores": "",
+  "reposo": 2.47
+ },
+ "httpz|c64-close": {
+  "rps": 50825.72,
+  "p50": 0.452,
+  "p99": 36.12,
+  "total": 763215,
+  "cpu": 199.9,
+  "mem": 19.64,
+  "hilos": 34,
+  "errores": "connect 0, read 763207, write 0, timeout 59",
+  "reposo": 2.47
+ }
+}

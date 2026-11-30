@@ -1,0 +1,371 @@
+{
+ "info": {
+  "nethttp": {
+   "bin": 13988730,
+   "bin_sw": 9621664,
+   "img": 7.271136283874512,
+   "deps": 8,
+   "loc": 51
+  },
+  "gin": {
+   "bin": 31118482,
+   "bin_sw": 21229728,
+   "img": 15.428422927856445,
+   "deps": 19,
+   "loc": 45
+  },
+  "echo": {
+   "bin": 14880752,
+   "bin_sw": 10236064,
+   "img": 7.749321937561035,
+   "deps": 9,
+   "loc": 43
+  },
+  "fiber": {
+   "bin": 23540242,
+   "bin_sw": 16150688,
+   "img": 12.282149314880371,
+   "deps": 21,
+   "loc": 41
+  },
+  "chi": {
+   "bin": 14093171,
+   "bin_sw": 9695392,
+   "img": 7.327528953552246,
+   "deps": 9,
+   "loc": 53
+  }
+ },
+ "cargas": {
+  "fiber|uno-c16": {
+   "rps": 286386.84,
+   "p50": 0.034,
+   "p99": 0.11900000000000001,
+   "total": 4324396,
+   "cpu": 187.7,
+   "mem": 10.53,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.48
+  },
+  "fiber|uno-c64": {
+   "rps": 390706.57,
+   "p50": 0.138,
+   "p99": 0.52,
+   "total": 5875193,
+   "cpu": 198.8,
+   "mem": 10.8,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 55",
+   "reposo": 3.48
+  },
+  "fiber|uno-c256": {
+   "rps": 377703.79,
+   "p50": 0.655,
+   "p99": 1.52,
+   "total": 5700411,
+   "cpu": 199.1,
+   "mem": 21.3,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.48
+  },
+  "fiber|lista50-c64": {
+   "rps": 136723.71,
+   "p50": 0.405,
+   "p99": 1.4,
+   "total": 2055232,
+   "cpu": 196.1,
+   "mem": 16.86,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 59",
+   "reposo": 3.48
+  },
+  "fiber|post-c64": {
+   "rps": 291231.48,
+   "p50": 0.188,
+   "p99": 0.74,
+   "total": 4397579,
+   "cpu": 198.5,
+   "mem": 11.96,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.48
+  },
+  "fiber|uno-c64-close": {
+   "rps": 28007.47,
+   "p50": 0.404,
+   "p99": 8.39,
+   "total": 422509,
+   "cpu": 53.6,
+   "mem": 18.46,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 41",
+   "reposo": 3.48
+  },
+  "chi|uno-c16": {
+   "rps": 217258.47,
+   "p50": 0.046,
+   "p99": 0.28500000000000003,
+   "total": 3258879,
+   "cpu": 194.6,
+   "mem": 10.77,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 11",
+   "reposo": 2.38
+  },
+  "chi|uno-c64": {
+   "rps": 230827.96,
+   "p50": 0.234,
+   "p99": 0.91,
+   "total": 3485511,
+   "cpu": 195.7,
+   "mem": 10.62,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 2.38
+  },
+  "chi|uno-c256": {
+   "rps": 222905.39,
+   "p50": 1.12,
+   "p99": 2.65,
+   "total": 3359641,
+   "cpu": 196.7,
+   "mem": 16.95,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 49",
+   "reposo": 2.38
+  },
+  "chi|lista50-c64": {
+   "rps": 121720.36,
+   "p50": 0.461,
+   "p99": 1.54,
+   "total": 1837954,
+   "cpu": 197.3,
+   "mem": 12.54,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 2.38
+  },
+  "chi|post-c64": {
+   "rps": 178141.8,
+   "p50": 0.306,
+   "p99": 1.16,
+   "total": 2689884,
+   "cpu": 195.7,
+   "mem": 10.38,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 2.38
+  },
+  "chi|uno-c64-close": {
+   "rps": 20106.28,
+   "p50": 0.685,
+   "p99": 8.35,
+   "total": 303039,
+   "cpu": 57.2,
+   "mem": 16.84,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 2.38
+  },
+  "nethttp|uno-c16": {
+   "rps": 225966.27,
+   "p50": 0.044,
+   "p99": 0.272,
+   "total": 3412006,
+   "cpu": 195.2,
+   "mem": 11.03,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.19
+  },
+  "nethttp|uno-c64": {
+   "rps": 243148.04,
+   "p50": 0.223,
+   "p99": 0.88,
+   "total": 3671472,
+   "cpu": 196.3,
+   "mem": 10.17,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.19
+  },
+  "nethttp|uno-c256": {
+   "rps": 234230.69,
+   "p50": 1.06,
+   "p99": 2.62,
+   "total": 3533168,
+   "cpu": 197.2,
+   "mem": 16.21,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 212",
+   "reposo": 3.19
+  },
+  "nethttp|lista50-c64": {
+   "rps": 123551.43,
+   "p50": 0.454,
+   "p99": 1.52,
+   "total": 1865609,
+   "cpu": 197.4,
+   "mem": 12.82,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.19
+  },
+  "nethttp|post-c64": {
+   "rps": 184489.91,
+   "p50": 0.296,
+   "p99": 1.12,
+   "total": 2773352,
+   "cpu": 195.7,
+   "mem": 10.54,
+   "hilos": 6,
+   "errores": "connect 0, read 0, write 0, timeout 60",
+   "reposo": 3.19
+  },
+  "nethttp|uno-c64-close": {
+   "rps": 19995.43,
+   "p50": 0.6920000000000001,
+   "p99": 8.39,
+   "total": 301794,
+   "cpu": 56.5,
+   "mem": 15.6,
+   "hilos": 6,
+   "errores": "",
+   "reposo": 3.19
+  },
+  "gin|uno-c16": {
+   "rps": 220134.86,
+   "p50": 0.045,
+   "p99": 0.277,
+   "total": 3324026,
+   "cpu": 194.9,
+   "mem": 10.02,
+   "hilos": 5,
+   "errores": "",
+   "reposo": 3.16
+  },
+  "gin|uno-c64": {
+   "rps": 234891.12,
+   "p50": 0.229,
+   "p99": 0.95,
+   "total": 3546579,
+   "cpu": 196.0,
+   "mem": 10.94,
+   "hilos": 5,
+   "errores": "connect 0, read 0, write 0, timeout 59",
+   "reposo": 3.16
+  },
+  "gin|uno-c256": {
+   "rps": 230289.36,
+   "p50": 1.08,
+   "p99": 2.67,
+   "total": 3473561,
+   "cpu": 197.2,
+   "mem": 17.09,
+   "hilos": 5,
+   "errores": "",
+   "reposo": 3.16
+  },
+  "gin|lista50-c64": {
+   "rps": 103441.83,
+   "p50": 0.537,
+   "p99": 1.77,
+   "total": 1555432,
+   "cpu": 194.3,
+   "mem": 13.28,
+   "hilos": 5,
+   "errores": "connect 0, read 0, write 0, timeout 58",
+   "reposo": 3.16
+  },
+  "gin|post-c64": {
+   "rps": 171855.74,
+   "p50": 0.316,
+   "p99": 1.24,
+   "total": 2595040,
+   "cpu": 195.4,
+   "mem": 10.78,
+   "hilos": 5,
+   "errores": "",
+   "reposo": 3.16
+  },
+  "gin|uno-c64-close": {
+   "rps": 19519.69,
+   "p50": 0.6910000000000001,
+   "p99": 8.43,
+   "total": 294607,
+   "cpu": 55.8,
+   "mem": 15.54,
+   "hilos": 5,
+   "errores": "",
+   "reposo": 3.16
+  },
+  "echo|uno-c16": {
+   "rps": 218504.16,
+   "p50": 0.046,
+   "p99": 0.278,
+   "total": 3277556,
+   "cpu": 195.7,
+   "mem": 10.18,
+   "hilos": 8,
+   "errores": "connect 0, read 0, write 0, timeout 12",
+   "reposo": 2.78
+  },
+  "echo|uno-c64": {
+   "rps": 229525.11,
+   "p50": 0.23700000000000002,
+   "p99": 0.93,
+   "total": 3465766,
+   "cpu": 196.5,
+   "mem": 11.18,
+   "hilos": 9,
+   "errores": "",
+   "reposo": 2.78
+  },
+  "echo|uno-c256": {
+   "rps": 223554.19,
+   "p50": 1.11,
+   "p99": 2.67,
+   "total": 3369698,
+   "cpu": 197.4,
+   "mem": 17.73,
+   "hilos": 9,
+   "errores": "connect 0, read 0, write 0, timeout 174",
+   "reposo": 2.78
+  },
+  "echo|lista50-c64": {
+   "rps": 120585.9,
+   "p50": 0.466,
+   "p99": 1.58,
+   "total": 1820836,
+   "cpu": 197.7,
+   "mem": 13.13,
+   "hilos": 9,
+   "errores": "",
+   "reposo": 2.78
+  },
+  "echo|post-c64": {
+   "rps": 179454.74,
+   "p50": 0.305,
+   "p99": 1.16,
+   "total": 2699358,
+   "cpu": 196.4,
+   "mem": 10.98,
+   "hilos": 9,
+   "errores": "connect 0, read 0, write 0, timeout 59",
+   "reposo": 2.78
+  },
+  "echo|uno-c64-close": {
+   "rps": 19289.11,
+   "p50": 0.704,
+   "p99": 8.48,
+   "total": 291286,
+   "cpu": 56.9,
+   "mem": 15.63,
+   "hilos": 9,
+   "errores": "",
+   "reposo": 2.78
+  }
+ }
+}

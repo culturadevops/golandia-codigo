@@ -1,0 +1,13 @@
+.{
+    .name = .banco_httpz,
+    .version = "0.0.1",
+    .fingerprint = 0x96f1a004c94d7aa3,
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .dependencies = .{
+        .httpz = .{
+            .url = "https://github.com/karlseguin/http.zig/archive/78059fc006466ece6580154da49df42f6aa8c118.tar.gz",
+            .hash = "httpz-0.0.0-PNVzrGZyCQBImiP3q-Wahx2Mw75JAFaet-5ckmRLsMBg",
+        },
+    },
+}

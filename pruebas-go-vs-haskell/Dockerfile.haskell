@@ -1,0 +1,11 @@
+FROM haskell:9.14.1 AS build
+WORKDIR /src
+RUN cabal update
+COPY src /src
+RUN cabal build exe:servidor && cp "$(cabal list-bin exe:servidor)" /servidor && strip /servidor \
+ && grep -o '"pkg-name":"\(warp\|wai\|unordered-containers\|text\)","pkg-version":"[^"]*"' dist-newstyle/cache/plan.json | sort -u > /versiones.txt
+FROM debian:bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends libgmp10 libffi8 && rm -rf /var/lib/apt/lists/*
+COPY --from=build /servidor /servidor
+EXPOSE 8080
+ENTRYPOINT ["/servidor"]

@@ -1,0 +1,8 @@
+{
+  "name": "servidor",
+  "targetName": "servidor",
+  "targetType": "executable",
+  "dependencies": {
+    "vibe-http": "~>1.5.1"
+  }
+}

@@ -1,0 +1,6 @@
+FROM julia:1.13.4
+RUN julia -e 'using Pkg; Pkg.add("HTTP"); Pkg.precompile(); using HTTP' \
+ && julia -e 'using Pkg; Pkg.status()' 2>&1 | tr '\n' ' ' > /versiones.txt
+COPY src /app
+EXPOSE 8080
+ENTRYPOINT ["julia", "/app/servidor.jl"]
