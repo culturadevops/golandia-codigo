@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Alpine.js 3.17.6 + Go</title>
+<script defer src="/js/alpine-3.17.6.min.js"></script>
+</head>
+<body>
+<main x-data="{
+  q: '', ultima: '', total: 0, paquetes: [], texto: '', tareas: [],
+  async buscar() {
+    const r = await fetch('/api/buscar?q=' + encodeURIComponent(this.q));
+    const d = await r.json();
+    this.total = d.total; this.paquetes = d.paquetes; this.ultima = d.q;
+  },
+  async agregar() {
+    const r = await fetch('/api/tareas', {method: 'POST', headers: {'Content-Type': 'application/json'},
+                                          body: JSON.stringify({texto: this.texto})});
+    this.tareas = await r.json(); this.texto = '';
+  }
+}">
+  <input id="q" x-model="q" @input="buscar()" placeholder="Buscar paquete" autocomplete="off">
+  <div id="resultados" :data-q="ultima">
+    <p class="total" x-text="total + ' paquetes'"></p>
+    <ul><template x-for="p in paquetes" :key="p.nombre"><li><span x-text="p.nombre"></span> <span x-text="'★ ' + p.estrellas"></span></li></template></ul>
+  </div>
+  <form @submit.prevent="agregar()"><input id="texto" x-model="texto" autocomplete="off"><button>Agregar</button></form>
+  <ol id="tareas" :data-n="tareas.length"><template x-for="t in tareas"><li x-text="t"></li></template></ol>
+</main>
+</body>
+</html>

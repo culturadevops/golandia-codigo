@@ -1,0 +1,14 @@
+# Lua 5.5.1 (PUC, compilado de lua.org con su Makefile: -O2), LuaJIT de OpenResty 1.31.9.1 y Go 1.27.2, en la misma imagen.
+FROM golang:1.27.2 AS go
+COPY computo.go /src/computo.go
+RUN cd /src && go mod init computo && CGO_ENABLED=0 go build -o /computo-go .
+FROM openresty/openresty:1.31.9.1-bookworm AS resty
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends gcc make libc6-dev curl ca-certificates \
+ && curl -fsSLO https://www.lua.org/ftp/lua-5.5.1.tar.gz \
+ && echo "1c4b4068d67061f2a2231ad2b5422e77acea1487ea9890f6320af614f4373dce  lua-5.5.1.tar.gz" | sha256sum -c \
+ && tar xzf lua-5.5.1.tar.gz && make -C lua-5.5.1 linux && cp lua-5.5.1/src/lua /usr/local/bin/lua5.5 && rm -rf lua-5.5.1*
+COPY --from=resty /usr/local/openresty/luajit /usr/local/openresty/luajit
+COPY --from=go /computo-go /usr/local/bin/computo-go
+COPY computo.lua /computo.lua
+ENV PATH=/usr/local/openresty/luajit/bin:$PATH

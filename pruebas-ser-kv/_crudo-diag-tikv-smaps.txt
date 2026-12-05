@@ -1,0 +1,25 @@
+[candado] tomado para kv smaps tras 0 s
+1283472 kB  7ca98c200000-7caa0ee00000 rw-p 00000000 00:00 0 
+425500 kB  7caa65e00000-7caa86200000 rw-p 00000000 00:00 0 
+242720 kB  7caa2e800000-7caa57000000 rw-p 00000000 00:00 0 
+\"memory-usage-limit\":\"3221225471B\"
+\"grpc-memory-pool-quota\":\"9223372036854775807B\"
+\"end-point-memory-quota\":\"512MiB\"
+\"txn-status-cache-capacity\":5120000
+\"memory-quota\":\"256MiB\"
+\"block-cache\":{\"shared\":null
+\"capacity\":\"1932735283B\"
+\"strict-capacity-limit\":false
+\"capacity\":\"0KiB\"
+\"notify-capacity\":40960
+\"store-io-notify-capacity\":40960
+\"write-buffer-limit\":null
+\"block-cache-size\":null
+\"disable-block-cache\":false
+\"write-buffer-limit\":null
+\"prepopulate-block-cache\":\"disabled\"
+\"block-cache-size\":null
+\"disable-block-cache\":false
+\"write-buffer-limit\":null
+\"prepopulate-block-cache\":\"disabled\"
+[candado] suelto (rc=0)

@@ -1,0 +1,20 @@
+# Garage (Rust) de un nodo: la configuración del quick-start oficial (v2.6.0), con LMDB (el motor por defecto desde v0.9.0)
+# en vez de sqlite. Todo lo demás, por defecto: block_size 1M, compression_level 1 (zstd), metadata_fsync false.
+metadata_dir = "/var/lib/garage/meta"
+data_dir = "/var/lib/garage/data"
+db_engine = "lmdb"
+
+replication_factor = 1
+
+rpc_bind_addr = "[::]:3901"
+rpc_public_addr = "127.0.0.1:3901"
+rpc_secret = "9f1c3b7a2e4d6f80a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718"
+
+[s3_api]
+s3_region = "garage"
+api_bind_addr = "[::]:3900"
+root_domain = ".s3.garage.localhost"
+
+[admin]
+api_bind_addr = "[::]:3903"
+admin_token = "banco-gl-ser-admin"

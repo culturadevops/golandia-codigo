@@ -1,0 +1,1 @@
+- mistralrs: primera respuesta completa a los **8.5 s** de `docker run` (incluye cargar el modelo)

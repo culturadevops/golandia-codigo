@@ -1,0 +1,10 @@
+FROM clojure:temurin-25-tools-deps-1.12.7.1681-trixie-slim AS build
+WORKDIR /src
+COPY src/deps.edn /src/
+RUN clojure -P && clojure -P -T:build
+COPY src /src
+RUN clojure -T:build uber && cp target/servidor.jar /servidor.jar
+FROM eclipse-temurin:25-jre
+COPY --from=build /servidor.jar /servidor.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "/servidor.jar"]

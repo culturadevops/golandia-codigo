@@ -1,0 +1,15 @@
+[candado] tomado para kv diag tikv tras 0 s
+--- reposo
+gl-ser-kv-tikv 1007MiB / 1GiB
+[2026/12/03 18:03:32.997 +00:00] [INFO] [lib.rs:91] ["Enable Features:   memory-engine pprof-fp jemalloc mem-profiling portable sse test-engine-kv-rocksdb test-engine-raft-raft-engine trace-async-tasks openssl-vendored"] [thread_id=1]
+[2026/12/03 18:03:32.999 +00:00] [INFO] [mod.rs:125] ["cgroup quota: memory=Some(1073741824), cpu=Some(2.0), cores={}"] [thread_id=1]
+[2026/12/03 18:03:32.999 +00:00] [INFO] [mod.rs:132] ["memory limit in bytes: 1073741824, cpu cores quota: 2"] [thread_id=1]
+[2026/12/03 18:03:35.657 +00:00] [INFO] [config.rs:470] ["using default coprocessor quota"] [quota=ReadableSize(524288000)] [thread_id=1]
+[2026/12/03 18:03:35.671 +00:00] [INFO] [common.rs:122] ["using config"] [config="{\"slow-log-file\":\"\",\"slow-log-threshold\":\"1s\",\"panic-when-unexpected-key-or-data\":false,\"abort-on-panic\":false,\"memory-usage-limit\":\"805306366B\",\"memory-usage-hi
+[2026/12/03 18:03:35.880 +00:00] [INFO] [sst_importer.rs:210] ["sst importer memory limit when apply"] [size=322122547] [ratio=0.3] [thread_id=1]
+[2026/12/03 18:03:35.965 +00:00] [INFO] [server.rs:1598] ["cpu quota set to 2.0"] [thread_id=15]
+[2026/12/03 18:03:35.965 +00:00] [INFO] [server.rs:1604] ["memory limit set to 1073741824"] [thread_id=15]
+--- carga 100000
+OOMKilled=true Status=exited ExitCode=137
+gl-ser-kv-tikv 0B / 0B
+[candado] suelto (rc=0)

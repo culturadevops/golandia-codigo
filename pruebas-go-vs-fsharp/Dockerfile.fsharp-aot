@@ -1,0 +1,12 @@
+# Native AOT: un binario nativo, sin JIT. Necesita clang y zlib en la etapa de compilar.
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends clang zlib1g-dev && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY src/Servidor.fsproj /src/
+RUN dotnet restore -r linux-x64 -p:PublishAot=true
+COPY src /src
+RUN dotnet publish -c Release -r linux-x64 -p:PublishAot=true -o /app --no-restore && cp /app/servidor /servidor
+FROM mcr.microsoft.com/dotnet/runtime-deps:11.0
+COPY --from=build /servidor /servidor
+EXPOSE 8080
+ENTRYPOINT ["/servidor"]

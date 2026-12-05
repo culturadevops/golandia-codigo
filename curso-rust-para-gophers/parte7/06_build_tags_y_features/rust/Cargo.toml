@@ -1,0 +1,10 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+postgres = [] # en un proyecto real: postgres = ["dep:sqlx"], y la dependencia solo se baja si la pides
+
+[dependencies]

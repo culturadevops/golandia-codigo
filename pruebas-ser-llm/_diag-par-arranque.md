@@ -1,0 +1,3 @@
+- mistralrs: primera respuesta completa a los **8.3 s** de `docker run` (incluye cargar el modelo)
+- ollama create: rc=0 · `success [K[?25h[?2026l` (7.3 s desde docker run)
+- ollama: primera respuesta completa a los **10.8 s** de `docker run` (incluye cargar el modelo)

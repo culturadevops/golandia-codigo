@@ -1,0 +1,63 @@
+{
+ "contenedor": "gl-ser-llm-ollama",
+ "intervalo_s": 0.5,
+ "resumen": {
+  "muestras": 7,
+  "cpu_media": 354.8,
+  "cpu_max": 406.3,
+  "mem_max_mib": 1527.3,
+  "hilos_max": 41,
+  "frenadas": 0
+ },
+ "serie": [
+  {
+   "t": 0.0,
+   "cpu_pct": null,
+   "mem_mib": 1522.09,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 0.5,
+   "cpu_pct": 140.4,
+   "mem_mib": 1527.3,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 1.01,
+   "cpu_pct": 401.6,
+   "mem_mib": 1527.3,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 1.52,
+   "cpu_pct": 395.2,
+   "mem_mib": 1527.3,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 2.02,
+   "cpu_pct": 406.3,
+   "mem_mib": 1527.29,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 2.53,
+   "cpu_pct": 395.3,
+   "mem_mib": 1527.29,
+   "hilos": 41,
+   "frenadas": 0
+  },
+  {
+   "t": 3.04,
+   "cpu_pct": 389.9,
+   "mem_mib": 1526.71,
+   "hilos": 41,
+   "frenadas": 0
+  }
+ ]
+}

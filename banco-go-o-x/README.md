@@ -29,6 +29,10 @@ Código de estos vídeos del canal Golandia:
 - [¿Go o Scala Native? Lo medí: arranca como Go, pero con objetos (2026)](https://youtu.be/jP3u1IDPAP4)
 - [¿Go o TypeScript compilado a nativo? Bun AOT y scriptc, lo medí (2026)](https://youtu.be/94D-EpJk5jw)
 - [¿Go o Zig? La REVANCHA: un comentario tenía razón (medido)](https://youtu.be/gi2NjDjEwUE)
+- [¿Go o Lua? Lo medí: OpenResty contra Go, y la trampa de worker_processes auto (2026)](https://youtu.be/ZgUS-10C7g0)
+- [¿Go o Clojure? Lo medí: el recolector paró el programa 12 de cada 20 segundos (2026)](https://youtu.be/K31eiUOwIbE)
+- [¿Go o F#? Lo medí: el rival más parejo de Go, con .NET 11 y Native AOT (2026)](https://youtu.be/U0B0BFYGmM8)
+- [¿Go o V? Lo medí: con 4 clientes le gana a Go, con 16 se hunde (vlang 0.5.2, 2026)](https://youtu.be/LXqaIl0tRHQ)
 
 ## Qué es
 

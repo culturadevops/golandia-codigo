@@ -1,0 +1,6 @@
+# La imagen ingenua: compilar y correr en la imagen oficial de Go, con todo el compilador dentro.
+FROM golang:1.27.4
+WORKDIR /src
+COPY . .
+RUN go build -o /usr/local/bin/corto .
+CMD ["corto", "servir"]

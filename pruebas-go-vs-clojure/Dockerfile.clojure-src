@@ -1,0 +1,8 @@
+# Sin compilar antes (sin AOT): Clojure lee y compila servidor.clj al arrancar, como en desarrollo.
+FROM clojure:temurin-25-tools-deps-1.12.7.1681-trixie-slim
+WORKDIR /src
+COPY src/deps.edn /src/
+RUN clojure -P
+COPY src /src
+EXPOSE 8080
+ENTRYPOINT ["clojure", "-M", "-m", "servidor"]

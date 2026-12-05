@@ -1,0 +1,10 @@
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
+WORKDIR /src
+COPY src/Servidor.fsproj /src/
+RUN dotnet restore
+COPY src /src
+RUN dotnet publish -c Release -o /app --no-restore
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
+COPY --from=build /app /app
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "/app/servidor.dll"]

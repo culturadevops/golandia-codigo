@@ -276,6 +276,40 @@ Si el vídeo es para **miembros del canal**, la carpeta lo dice en su README y e
 | [`pruebas-zig-revancha`](pruebas-zig-revancha/) | ¿Go o Zig? La REVANCHA: un comentario tenía razón (medido) | [gi2NjDjEwUE](https://youtu.be/gi2NjDjEwUE) |
 | [`tier-librerias-go`](tier-librerias-go/) | Tier list de librerías de Go 2026 (con datos: quién sigue viva y quién no) | [HyZ8G5PWGZ8](https://youtu.be/HyZ8G5PWGZ8) |
 |  | errgroup en Golang: cancela todas las goroutines cuando una falla | [84GL0erarps](https://youtu.be/84GL0erarps) |
+| [`pruebas-go-vs-lua`](pruebas-go-vs-lua/) | ¿Go o Lua? Lo medí: OpenResty contra Go, y la trampa de worker_processes auto (2026) | [ZgUS-10C7g0](https://youtu.be/ZgUS-10C7g0) |
+| [`pruebas-go-vs-clojure`](pruebas-go-vs-clojure/) | ¿Go o Clojure? Lo medí: el recolector paró el programa 12 de cada 20 segundos (2026) | [K31eiUOwIbE](https://youtu.be/K31eiUOwIbE) |
+| [`pruebas-go-vs-fsharp`](pruebas-go-vs-fsharp/) | ¿Go o F#? Lo medí: el rival más parejo de Go, con .NET 11 y Native AOT (2026) | [U0B0BFYGmM8](https://youtu.be/U0B0BFYGmM8) |
+| [`pruebas-go-vs-v`](pruebas-go-vs-v/) | ¿Go o V? Lo medí: con 4 clientes le gana a Go, con 16 se hunde (vlang 0.5.2, 2026) | [LXqaIl0tRHQ](https://youtu.be/LXqaIl0tRHQ) |
+| [`pruebas-ser-prompt`](pruebas-ser-prompt/) | ¿oh-my-posh o Starship? Go contra Rust dibujando el prompt (lo medí) | [JlwEVubmGJo](https://youtu.be/JlwEVubmGJo) |
+| [`pruebas-ser-s3`](pruebas-ser-s3/) | ¿MinIO o Garage? Go contra Rust como servidor S3 (lo medí) | [P1OH1qtLIK4](https://youtu.be/P1OH1qtLIK4) |
+| [`pruebas-ser-kv`](pruebas-ser-kv/) | ¿etcd o TiKV? Go contra Rust como base de clave y valor (lo medí) | [6JAU-llMVqo](https://youtu.be/6JAU-llMVqo) |
+| [`pruebas-ser-orm`](pruebas-ser-orm/) | ¿GORM o SeaORM? El ORM de Go contra el de Rust (lo medí) | [AMfz6Fi3rlU](https://youtu.be/AMfz6Fi3rlU) |
+| [`pruebas-ser-llm`](pruebas-ser-llm/) | ¿Ollama o mistral.rs? El servidor de IA de Go contra el de Rust (lo medí) | [Q0x1Fy940tE](https://youtu.be/Q0x1Fy940tE) |
+| [`pruebas-ser-laravelgo`](pruebas-ser-laravelgo/) | Laravel ya existe en Go: lo instalé y lo medí contra PHP, Goravel y net/http | [e96W1ejFGKg](https://youtu.be/e96W1ejFGKg) |
+| [`pruebas-ser-front`](pruebas-ser-front/) | ¿Alpine.js, htmx 4 o Datastar? El frontend para tu backend en Go (lo medí) | [PDKph2_8tBQ](https://youtu.be/PDKph2_8tBQ) |
+| [`curso-laravel-go`](curso-laravel-go/) | Curso de Laravel Go parte 1 de 6: instalación, estructura y primera ruta (miembros) | [ZxdyyZ7Vlwo](https://youtu.be/ZxdyyZ7Vlwo) |
+|  | Curso de Laravel Go parte 2 de 6: rutas, handlers y respuestas (miembros) | [eXDCvmaEOg8](https://youtu.be/eXDCvmaEOg8) |
+|  | Curso de Laravel Go parte 3 de 6: base de datos, migraciones y modelos (miembros) | [ZdnQkda7Y0I](https://youtu.be/ZdnQkda7Y0I) |
+|  | Curso de Laravel Go parte 4 de 6: validación y autenticación (miembros) | [16wkrt4X3A8](https://youtu.be/16wkrt4X3A8) |
+|  | Curso de Laravel Go parte 5 de 6: colas, tareas en paralelo y workflows (miembros) | [LwoatjzJ2pM](https://youtu.be/LwoatjzJ2pM) |
+|  | Curso de Laravel Go parte 6 de 6: pruebas y despliegue en una imagen Docker (miembros) | [rt60Ap2jBRQ](https://youtu.be/rt60Ap2jBRQ) |
+| [`curso-rust-para-gophers`](curso-rust-para-gophers/) | Rust para programadores de Go parte 1 de 8: del recolector de basura al ownership (miembros) | [Rv_XgxPwtp0](https://youtu.be/Rv_XgxPwtp0) |
+|  | Rust para programadores de Go parte 2 de 8: préstamos y lifetimes (miembros) | [ndQ8uj-XTWA](https://youtu.be/ndQ8uj-XTWA) |
+|  | Rust para programadores de Go parte 3 de 8: de if err != nil a Result y ? (miembros) | [X8LT07rD3TI](https://youtu.be/X8LT07rD3TI) |
+|  | Rust para programadores de Go parte 4 de 8: de interfaces a traits (miembros) | [TnQzelKtMX4](https://youtu.be/TnQzelKtMX4) |
+|  | Rust para programadores de Go parte 5 de 8: genéricos en Go y en Rust (miembros) | [PAwJMbibu18](https://youtu.be/PAwJMbibu18) |
+|  | Rust para programadores de Go parte 6 de 8: de goroutines a async y Tokio (miembros) | [lirp-Vlfkx4](https://youtu.be/lirp-Vlfkx4) |
+|  | Rust para programadores de Go parte 7 de 8: de go mod y go test a Cargo y cargo test (miembros) | [XFKPCCXUS64](https://youtu.be/XFKPCCXUS64) |
+|  | Rust para programadores de Go parte 8 de 8: proyecto final en los dos lenguajes (miembros) | [_AJiW21ss7I](https://youtu.be/_AJiW21ss7I) |
+| [`curso-mismo-proyecto-go-rust`](curso-mismo-proyecto-go-rust/) | El mismo proyecto en Go y en Rust parte 1 de 5: una CLI (miembros) | [su_zKjvYcKM](https://youtu.be/su_zKjvYcKM) |
+|  | El mismo proyecto en Go y en Rust parte 2 de 5: una API HTTP (miembros) | [YXUit5LvxGU](https://youtu.be/YXUit5LvxGU) |
+|  | El mismo proyecto en Go y en Rust parte 3 de 5: un worker que procesa una cola (miembros) | [ls0Od_gNkYs](https://youtu.be/ls0Od_gNkYs) |
+|  | El mismo proyecto en Go y en Rust parte 4 de 5: binario e imagen Docker (miembros) | [2jNZo0Of-U4](https://youtu.be/2jNZo0Of-U4) |
+|  | El mismo proyecto en Go y en Rust parte 5 de 5: medir los dos (miembros) | [8M1xSoOmlBA](https://youtu.be/8M1xSoOmlBA) |
+| [`curso-go-y-rust-juntos`](curso-go-y-rust-juntos/) | Go y Rust juntos parte 1 de 4: llamar a Rust desde Go con cgo y FFI (miembros) | [YUs84u5cg_w](https://youtu.be/YUs84u5cg_w) |
+|  | Go y Rust juntos parte 2 de 4: Rust a WebAssembly, ejecutado desde Go con wazero (miembros) | [sYR9y8tGIOk](https://youtu.be/sYR9y8tGIOk) |
+|  | Go y Rust juntos parte 3 de 4: lo que cuesta cruzar la frontera, medido (miembros) | [O1ZOISQLCFM](https://youtu.be/O1ZOISQLCFM) |
+|  | Go y Rust juntos parte 4 de 4: cuándo sí y cuándo no (miembros) | [BLZUuptGA3I](https://youtu.be/BLZUuptGA3I) |
 
 ## Licencia
 

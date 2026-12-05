@@ -1,0 +1,13 @@
+[package]
+name = "texto"
+version = "0.1.0"
+edition = "2024"
+
+# Una biblioteca de Rust pensada para usarse desde fuera:
+#   staticlib → libtexto.a, para enlazarla dentro de un programa de Go con cgo (parte 1)
+#   cdylib    → libtexto.so en Linux, y texto.wasm con --target wasm32-unknown-unknown (parte 2)
+[lib]
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[profile.release]
+strip = true

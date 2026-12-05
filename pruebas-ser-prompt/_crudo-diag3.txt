@@ -1,0 +1,14 @@
+[candado] tomado para prompt diag3 tras 0 s
+REPO grande archivos=50000
+PROMPT gix |grande on  main [!?] ❯ |
+PROMPT conexe |grande on  main [!?] ❯ |
+GIT conexe ["git", "config", "-lz", "--show-origin", "--no-includes", "--show-scope", "--name-only"]
+GIT conexe ["/usr/bin/git", "-C", "/w/grande", "--git-dir", "/w/grande/.git", "-c", "core.fsmonitor=", "--work-tree", "/w/grande", "status", "--porcelain=2", "--branch"]
+TEXE vuelta=1 starship (gix, por defecto) | mediana_ms=42.828973500000004 media_ms=50.033148166666656
+TEXE vuelta=1 starship (use_git_executable) | mediana_ms=23.551537000000003 media_ms=37.79448106666667
+TEXE vuelta=1 oh-my-posh | mediana_ms=24.424591500000002 media_ms=38.262803250000005
+TEXE vuelta=2 starship (gix, por defecto) | mediana_ms=34.99477300000001 media_ms=42.49935216666667
+TEXE vuelta=2 starship (use_git_executable) | mediana_ms=24.9715015 media_ms=38.59422224999999
+TEXE vuelta=2 oh-my-posh | mediana_ms=30.340398 media_ms=40.78166068333333
+FIN
+[candado] suelto (rc=0)

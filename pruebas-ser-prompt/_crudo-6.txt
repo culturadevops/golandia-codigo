@@ -1,0 +1,42 @@
+VERSION omp 33.4.2
+VERSION starship starship 1.27.0
+VERSION git git version 2.47.3
+BINARIO omp 14655648
+BINARIO starship 12565272
+REPO grande archivos=50000 cambiados=20 nuevos=10
+REPO chico archivos=200 cambiados=1 nuevos=1
+PROMPT equivalente vacio starship |/w/vacio ❯ |
+PROMPT equivalente vacio omp |w/vacio ❯ |
+PROMPT defecto vacio starship |root in /w/vacio ⬢ [Docker] ❯ |
+PROMPT defecto vacio omp |  ]8;;file:/w/vacio\\vacio]8;;\\     ]0;bash in vacio |
+PROMPT equivalente chico starship |chico on  main [!?] ❯ |
+PROMPT equivalente chico omp |w/chico main ?1 ~1 ❯ |
+PROMPT defecto chico starship |root in chico on  main [!?] ⬢ [Docker] ❯ |
+PROMPT defecto chico omp |  ]8;;file:/w/chico\\chico]8;;\\  main ≢  ?1 ~1     ]0;bash in chico |
+PROMPT equivalente grande starship |grande on  main [!?] ❯ |
+PROMPT equivalente grande omp |w/grande main ?10 ~20 ❯ |
+PROMPT defecto grande starship |root in grande on  main [!?] ⬢ [Docker] ❯ |
+PROMPT defecto grande omp |  ]8;;file:/w/grande\\grande]8;;\\  main ≢  ?10 ~20     ]0;bash in grande |
+TIEMPO equivalente vacio starship media_ms=1.0760493833333336 mediana_ms=1.052453 min_ms=0.942801 max_ms=1.321691
+TIEMPO equivalente vacio omp media_ms=3.695232383333333 mediana_ms=2.75003 min_ms=2.407953 max_ms=41.336613
+TIEMPO equivalente chico starship media_ms=3.8197523666666666 mediana_ms=3.08825 min_ms=2.736355 max_ms=27.634684000000004
+TIEMPO equivalente chico omp media_ms=4.9182438999999984 mediana_ms=4.3908495 min_ms=3.628904 max_ms=24.158715
+TIEMPO equivalente grande starship media_ms=43.38243185000002 mediana_ms=33.9592395 min_ms=31.740608 max_ms=78.847789
+TIEMPO equivalente grande omp media_ms=37.993368216666674 mediana_ms=26.352668 min_ms=20.820543999999998 max_ms=80.8914
+TIEMPO defecto vacio starship media_ms=1.286704316666666 mediana_ms=1.2028390000000002 min_ms=1.083847 max_ms=1.9672080000000003
+TIEMPO defecto vacio omp media_ms=3.4360818 mediana_ms=3.368564 min_ms=3.085032 max_ms=4.187969000000001
+TIEMPO defecto chico starship media_ms=2.9848453666666668 mediana_ms=2.917785 min_ms=2.5314550000000002 max_ms=3.9391930000000004
+TIEMPO defecto chico omp media_ms=4.984438883333334 mediana_ms=4.7966120000000005 min_ms=4.443717 max_ms=6.775742
+TIEMPO defecto grande starship media_ms=40.65125323333332 mediana_ms=33.1904465 min_ms=31.412331000000002 max_ms=60.289475
+TIEMPO defecto grande omp media_ms=39.99533446666668 mediana_ms=27.696489500000002 min_ms=22.165914 max_ms=75.935626
+MEMORIA equivalente starship kb=22400 todas=[ 22332 22260 22096 21912 22400 22564 22408 22456 22560 ]
+PROCESOS equivalente starship total=3 [ 2 git; 1 starship;]
+MEMORIA equivalente omp kb=14640 todas=[ 14600 14696 14624 14640 14704 14680 14616 14588 14704 ]
+PROCESOS equivalente omp total=2 [ 1 git; 1 oh-my-posh;]
+MEMORIA defecto starship kb=24040 todas=[ 24200 23880 24036 24072 24040 24048 24088 23984 24008 ]
+PROCESOS defecto starship total=3 [ 2 git; 1 starship;]
+MEMORIA defecto omp kb=14660 todas=[ 14664 14648 14660 14636 14668 14736 14636 14548 14732 ]
+PROCESOS defecto omp total=4 [ 2 git; 1 oh-my-posh; 1 who;]
+INIT starship media_ms=0.8233571333333335 mediana_ms=0.8197075
+INIT omp media_ms=3.2052194666666662 mediana_ms=3.152994
+FIN

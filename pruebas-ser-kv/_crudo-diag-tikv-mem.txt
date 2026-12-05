@@ -1,0 +1,20 @@
+[candado] tomado para kv mem tras 0 s
+=== --memory 2g (30 s en reposo, sin claves)
+VmRSS:	 2108760 kB
+RssAnon:	 2036840 kB
+RssFile:	   71920 kB
+anon 2085724160
+file 44081152
+=== --memory 3g (30 s en reposo, sin claves)
+VmRSS:	 2454412 kB
+RssAnon:	 2036188 kB
+RssFile:	  418224 kB
+anon 2085060608
+file 351797248
+=== --memory 4g (30 s en reposo, sin claves)
+VmRSS:	 2454744 kB
+RssAnon:	 2036584 kB
+RssFile:	  418160 kB
+anon 2085462016
+file 229376
+[candado] suelto (rc=0)

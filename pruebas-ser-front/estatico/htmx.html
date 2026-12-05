@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>htmx 4.0.2 + Go</title>
+<script src="/js/htmx-4.0.2.min.js"></script>
+</head>
+<body>
+<main>
+  <input id="q" name="q" hx-get="/htmx/buscar" hx-trigger="input" hx-target="#resultados" hx-swap="outerHTML"
+         placeholder="Buscar paquete" autocomplete="off">
+  <div id="resultados" data-q=""></div>
+  <form hx-post="/htmx/tareas" hx-target="#tareas" hx-swap="outerHTML" hx-on:htmx:after:request="this.reset()">
+    <input id="texto" name="texto" autocomplete="off"><button>Agregar</button>
+  </form>
+  <ol id="tareas" data-n="0"></ol>
+</main>
+</body>
+</html>

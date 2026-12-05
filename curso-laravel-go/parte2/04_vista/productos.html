@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es">
+<body>
+<h1>Inventario ({{len .Productos}} productos)</h1>
+<ul>
+{{range .Productos}}
+  <li>{{.Nombre}} · {{.SKU}} · {{if eq .Stock 0}}agotado{{else}}{{.Stock}} en stock{{end}}</li>
+{{else}}
+  <li>No hay productos.</li>
+{{end}}
+</ul>
+</body>
+</html>

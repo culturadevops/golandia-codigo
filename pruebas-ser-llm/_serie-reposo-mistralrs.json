@@ -1,0 +1,112 @@
+{
+ "contenedor": "gl-ser-llm-mistralrs",
+ "intervalo_s": 0.5,
+ "resumen": {
+  "muestras": 14,
+  "cpu_media": 363.3,
+  "cpu_max": 401.0,
+  "mem_max_mib": 1972.48,
+  "hilos_max": 18,
+  "frenadas": 0
+ },
+ "serie": [
+  {
+   "t": 0.0,
+   "cpu_pct": null,
+   "mem_mib": 1939.57,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 0.5,
+   "cpu_pct": 113.4,
+   "mem_mib": 1961.57,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 1.01,
+   "cpu_pct": 378.2,
+   "mem_mib": 1961.82,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 1.52,
+   "cpu_pct": 380.1,
+   "mem_mib": 1940.43,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 2.02,
+   "cpu_pct": 392.6,
+   "mem_mib": 1940.43,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 2.53,
+   "cpu_pct": 389.6,
+   "mem_mib": 1940.28,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 3.04,
+   "cpu_pct": 381.0,
+   "mem_mib": 1940.53,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 3.54,
+   "cpu_pct": 383.6,
+   "mem_mib": 1955.86,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 4.05,
+   "cpu_pct": 337.7,
+   "mem_mib": 1972.48,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 4.56,
+   "cpu_pct": 396.3,
+   "mem_mib": 1947.99,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 5.07,
+   "cpu_pct": 391.1,
+   "mem_mib": 1947.99,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 5.58,
+   "cpu_pct": 392.5,
+   "mem_mib": 1945.95,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 6.08,
+   "cpu_pct": 401.0,
+   "mem_mib": 1945.95,
+   "hilos": 18,
+   "frenadas": 0
+  },
+  {
+   "t": 6.59,
+   "cpu_pct": 386.0,
+   "mem_mib": 1943.89,
+   "hilos": 18,
+   "frenadas": 0
+  }
+ ]
+}

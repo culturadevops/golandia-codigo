@@ -1,0 +1,10 @@
+[candado] tomado para prompt diag tras 0 s
+REPO grande archivos=50000
+GIT starship ["git", "config", "-lz", "--show-origin", "--no-includes", "--show-scope", "--name-only"]
+GIT starship ["/usr/bin/git", "-C", "/w/grande", "--git-dir", "/w/grande/.git", "-c", "core.fsmonitor=", "--work-tree", "/w/grande", "for-each-ref", "--format", "%(upstream) %(upstream:track)", "refs/heads/main"]
+GIT omp ["/usr/bin/git", "-C", "/w/grande", "--no-optional-locks", "-c", "core.quotepath=false", "-c", "color.status=false", "status", "-unormal", "--branch", "--porcelain=2"]
+TGIT git status --porcelain=2 (como Starship) | mediana_ms=21.466208
+TGIT git status -unormal --branch --porcelain=2 (como omp) | mediana_ms=20.8852875
+TGIT git rev-parse (barato) | mediana_ms=0.4924295
+FIN
+[candado] suelto (rc=0)

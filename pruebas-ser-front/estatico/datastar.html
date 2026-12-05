@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Datastar 1.0.5 + Go</title>
+<script type="module" src="/js/datastar-1.0.5.js"></script>
+</head>
+<body>
+<main data-signals="{q: '', texto: ''}">
+  <input id="q" data-bind:q data-on:input="@get('/datastar/buscar')" placeholder="Buscar paquete" autocomplete="off">
+  <div id="resultados" data-q=""></div>
+  <form data-on:submit__prevent="@post('/datastar/tareas')">
+    <input id="texto" data-bind:texto autocomplete="off"><button>Agregar</button>
+  </form>
+  <ol id="tareas" data-n="0"></ol>
+</main>
+</body>
+</html>

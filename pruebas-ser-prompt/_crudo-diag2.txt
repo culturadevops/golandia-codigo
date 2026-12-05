@@ -1,0 +1,46 @@
+[candado] tomado para prompt diag2 tras 0 s
+REPO grande archivos=50000
+TMOD starship module directory | mediana_ms=1.6898135
+TMOD starship module git_branch | mediana_ms=1.7087495
+TMOD starship module git_status | mediana_ms=50.5203905
+TMOD starship prompt (todo) | mediana_ms=37.19198
+--- starship timings
+TIMINGS 
+TIMINGS  Here are the timings of modules in your prompt (>=1ms or output):
+TIMINGS  git_status  -  50ms  -   "[!?] "
+TIMINGS  character   -  <1ms  -   "❯ "
+TIMINGS  directory   -  <1ms  -   "grande "
+TIMINGS  git_branch  -  <1ms  -   "on  main "
+--- oh-my-posh debug
+DEBUG Segments:
+DEBUG ConsoleTitle(false) -   0 ms
+DEBUG Path(true)         -   0 ms
+DEBUG Git(true)          -  20 ms
+DEBUG Status(true)       -   0 ms
+DEBUG Run duration: 22.376312ms
+DEBUG Cache path: /root/.cache/oh-my-posh
+DEBUG Config path: /cfg/omp.json
+DEBUG [TRACE] 17:08:52.682 store.go:](session prompt_count_cache) - 12.865µs
+DEBUG [TRACE] 17:08:52.682 terminal.go:setPromptCount() - 16.901µs
+DEBUG [TRACE] 17:08:52.682 terminal.go:setPwd() - 14.491µs
+DEBUG [TRACE] 17:08:52.682 terminal.go:Getenv(POSH_MAX_COLUMNS_LESS) - 3.085µs
+DEBUG [TRACE] 17:08:52.682 terminal.go:Init() - 40.4µs
+DEBUG [TRACE] 17:08:52.682 path.go:Path() - 176.284µs
+DEBUG [TRACE] 17:08:52.682 store.go:init(device omp.cache) - 198.294µs
+DEBUG [TRACE] 17:08:52.682 init.go:SessionID() - 19.26µs
+DEBUG [TRACE] 17:08:52.682 path.go:Path() - 37ns
+DEBUG [TRACE] 17:08:52.682 store.go:init(session .607e6b98-03ec-4eb0-84d4-c89b3b0fa862.omp.cache) - 15.546µs
+DEBUG [TRACE] 17:08:52.682 load.go:resolveConfigLocation() - 5.506µs
+DEBUG [TRACE] 17:08:52.682 store.go:](device DSC_CONFIGURATION) - 5.753µs
+DEBUG [TRACE] 17:08:52.683 load.go:read() - 267.26µs
+DEBUG [TRACE] 17:08:52.683 store.go:](session toggle_cache) - 13.737µs
+DEBUG [TRACE] 17:08:52.683 store.go:](session toggle_cache) - 4.763µs
+DEBUG [TRACE] 17:08:52.683 store.go:](device DSC_CONFIGURATION) - 6.227µs
+DEBUG [TRACE] 17:08:52.683 load.go:Parse() - 329.374µs
+DEBUG [TRACE] 17:08:52.683 load.go:Load() - 331.779µs
+DEBUG [TRACE] 17:08:52.683 store.go:](session template_cache) - 3.64µs
+DEBUG [TRACE] 17:08:52.683 cache.go:restoreCache() - 9.842µs
+DEBUG [TRACE] 17:08:52.683 terminal.go:StatusCodes() - 52ns
+DEBUG [TRACE] 17:08:52.683 store.go:](device is_wsl) - 3.12µs
+FIN
+[candado] suelto (rc=0)

@@ -1,0 +1,5 @@
+# Intento 1 (no se usa en el banco): compilar V 0.5.2 desde su código, como dice su README (git clone + make).
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends git make gcc libc6-dev ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+RUN git clone --depth 1 --branch 0.5.2 https://github.com/vlang/v /opt/v && make -C /opt/v

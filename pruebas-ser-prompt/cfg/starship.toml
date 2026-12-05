@@ -1,0 +1,3 @@
+# Configuración «equivalente»: carpeta, rama de git, estado de git y el carácter del prompt (rojo si el último comando falló).
+add_newline = false
+format = "$directory$git_branch$git_status$character"

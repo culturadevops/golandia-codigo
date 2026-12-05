@@ -1,0 +1,22 @@
+[package]
+name = "corto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+axum = "0.8"
+clap = { version = "4", features = ["derive"] }
+redis = { version = "1.8.3", features = ["tokio-comp"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+url = "2"
+
+# Parte 4: un binario más chico. strip quita los símbolos; lto y codegen-units=1 optimizan el programa entero
+# (compila más lento a cambio).
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1

@@ -1,0 +1,6 @@
+# La imagen ingenua: compilar y correr en la imagen oficial de Rust, con el compilador y target/ dentro.
+FROM rust:1.99.1-trixie
+WORKDIR /src
+COPY . .
+RUN cargo build --release
+CMD ["/src/target/release/corto", "servir"]
