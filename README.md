@@ -310,6 +310,11 @@ Si el vídeo es para **miembros del canal**, la carpeta lo dice en su README y e
 |  | Go y Rust juntos parte 2 de 4: Rust a WebAssembly, ejecutado desde Go con wazero (miembros) | [sYR9y8tGIOk](https://youtu.be/sYR9y8tGIOk) |
 |  | Go y Rust juntos parte 3 de 4: lo que cuesta cruzar la frontera, medido (miembros) | [O1ZOISQLCFM](https://youtu.be/O1ZOISQLCFM) |
 |  | Go y Rust juntos parte 4 de 4: cuándo sí y cuándo no (miembros) | [BLZUuptGA3I](https://youtu.be/BLZUuptGA3I) |
+| [`pruebas-lgr-laravelgo-vs-rust`](pruebas-lgr-laravelgo-vs-rust/) | Laravel Go vs Laravel Rust: la misma app en los dos, medida | [OkFzpnK-L7g](https://youtu.be/OkFzpnK-L7g) |
+| [`rea-binario-go`](rea-binario-go/) | ¿Qué saca REA de tu binario de Go? Lo probé con garble, Ghidra y una IA local | [yj9EKlRpfQ4](https://youtu.be/yj9EKlRpfQ4) |
+| [`pruebas-lpg-laravelphp-vs-go`](pruebas-lpg-laravelphp-vs-go/) | Laravel PHP contra Laravel Go: la misma app en los dos, medida | [f0NpgJ0YLxo](https://youtu.be/f0NpgJ0YLxo) |
+| [`pruebas-pyl-por-que-python-es-lento`](pruebas-pyl-por-que-python-es-lento/) | ¿Por qué Python es lento? (y por qué YouTube, Instagram y la NASA lo usan igual) | [3Jww5uwxxV0](https://youtu.be/3Jww5uwxxV0) |
+| [`pruebas-mcp-servidor-mcp-en-go`](pruebas-mcp-servidor-mcp-en-go/) | Cómo hacer un servidor MCP en Go paso a paso (SDK oficial) | [wIMedYKmqT0](https://youtu.be/wIMedYKmqT0) |
 
 ## Licencia
 

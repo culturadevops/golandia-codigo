@@ -1,0 +1,1 @@
+0x00628d00 is a mapped analysis address that holds no disassembled code and no procedure. Read as a file offset instead: File offset 0x00628d00 has no loaded source mapping for the admitted target file; Ghidra image base: 0x400000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image.
